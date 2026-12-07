@@ -1,0 +1,5 @@
+pandas>=2.0
+requests>=2.31
+matplotlib>=3.7
+# AlphaGenome scoring (step 3) also needs:
+# alphagenome
